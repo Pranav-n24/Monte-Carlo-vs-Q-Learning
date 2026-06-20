@@ -2,7 +2,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 import random
 import statistics
-#defining the distributions for no risk, low, and high risk options
+# defining the distributions for no risk, low, and high risk options
+# the distribution represents the return on an arbitrary stock
 distribution_options = {"L":{"mean":1,"std":1}, 
                         "M":{"mean":2,"std":4},
                         "H":{"mean":4,"std":10}
